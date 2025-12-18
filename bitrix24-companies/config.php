@@ -1,0 +1,7 @@
+<?php
+
+return [
+    'WEBHOOK_URL' => 'https://your-domain.bitrix24.ru/rest/1/your_webhook/'
+];
+
+
